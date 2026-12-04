@@ -1,4 +1,4 @@
-# Scam Graph (EnfoldAI hackathon, Scam Graph Track)
+# Scam Graph (EnfoldAI hackathon, Scam Graph Track) https://scam-graph.streamlit.app/ 
 
 ## How the world was built
 `world/generate.py` is deterministic (fixed seed). It creates 4 hidden campaigns (fake e-challan, KYC update,
@@ -33,7 +33,7 @@ IP evidence is dropped when domains were active more than 14 days apart.
     pip install -r requirements.txt
     streamlit run app.py
 
-Hosted app: <STREAMLIT URL>
+Hosted app: [<STREAMLIT URL>](https://scam-graph.streamlit.app/)
 Command-line version: python run.py all
 
 ## Confidence policy
