@@ -1,0 +1,12 @@
+{
+ "seed": 20260401,
+ "total_domains": 294,
+ "campaign_domains": 120,
+ "decoy_domains": 174,
+ "demo_seeds": {
+  "domain": "echallan-3uxev.example",
+  "upi": "kyc.w0.ujw@testpay",
+  "phone": "000-9300-5871",
+  "taskjob_domain": "taskjob-loan-g2stz.example"
+ }
+}
